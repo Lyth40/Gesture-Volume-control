@@ -1,0 +1,4 @@
+comtypes==1.4.16
+cvzone==1.6.1
+numpy==2.4.4
+pycaw==20251023
